@@ -40,8 +40,31 @@ img{
     display:grid;
     grid-template-columns: repeat(8, 100px);
     overflow-y: hidden;
+    padding:10px
 }
 .com{
     text-decoration: none;
     color:black;
+}
+.lis{
+    border-radius:10px;
+
+}
+#lists{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    gap:20px;
+    
+}
+.list{
+    text-decoration: none;
+    color:black;
+    
+}
+.listing{
+    box-shadow: 2px 2px 2px gray;
+    border:1px solid;
+    border-radius:10px;
+    background-color:burlywood
 }
