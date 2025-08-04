@@ -23,6 +23,17 @@ img{
 .mind{
     padding-left:20px;
 }
+.icon:hover{
+    color:blueviolet
+}
+button:hover{
+    background-color:blueviolet;
+    color:white;
+}
+.listing:hover{
+    background-color:darkkhaki
+
+}
 
 .food{
     display:flex;
@@ -130,6 +141,9 @@ button{
         grid-template-columns: 340px 340px ;
         gap:50px;
         
+    }
+    p{
+        font-size:1.1rem;
     }
 
 }
