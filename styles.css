@@ -1,0 +1,37 @@
+body{
+    background-color: cornsilk;
+}
+.up-bar{
+    display:flex;
+    justify-content: space-between;
+    padding:20px;
+}
+.icon{
+    font-size:1.2rem;
+    text-decoration: none;
+    color:black
+}
+#text{
+    width:70%;
+    height:20px;
+    border-radius:10px;
+    border:1px solid;
+}
+img{
+    border-radius:50%;
+}
+.mind{
+    padding-left:20px;
+}
+
+.food{
+    display:flex;
+    flex-direction:column;
+}
+#foods{
+    display: flex;
+    gap:15px;
+    overflow-y: hidden;
+    padding:5px 20px;
+
+}
