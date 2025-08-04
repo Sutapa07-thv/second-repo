@@ -66,5 +66,54 @@ img{
     box-shadow: 2px 2px 2px gray;
     border:1px solid;
     border-radius:10px;
-    background-color:burlywood
+    background-color:burlywood;
+    
+}
+.button{
+    width:50%;
+    height:30px;
+   position:relative;
+    left:90px;
+    top:40px;
+    font-size:1.3rem;
+    margin-bottom:30px;
+    background-color:orange;
+    border-radius:10px;
+}
+.listing h3 {
+    padding-left:20px;
+    
+}
+.listing p{
+    padding-left:20px;
+   font-style: italic;
+}
+
+
+@media screen and (min-width:700px){
+    .icon{
+        font-size:2rem;
+    }
+    #text{
+        
+        height:30px;
+    }
+    .mind{
+        font-size:1.5rem;
+    }
+    .food img{
+        width:200px;
+        height:200px;
+    }
+    #foods,#brands{
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    #brands{
+        gap:120px;
+    }
+    .com img{
+        width:200px;
+        height:200px;
+    }
 }
