@@ -35,3 +35,13 @@ img{
     padding:5px 20px;
 
 }
+
+#brands{
+    display:grid;
+    grid-template-columns: repeat(8, 100px);
+    overflow-y: hidden;
+}
+.com{
+    text-decoration: none;
+    color:black;
+}
